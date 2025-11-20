@@ -1,1 +1,5 @@
-# Notes for 2025-10-27
+# Stock Notes — 2025-10-27
+
+Daily auto-created folder for tracking stock notes.
+
+You can write anything for this date here.
